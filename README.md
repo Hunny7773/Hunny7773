@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hey, I'm Jayvardhan
 
-<!--
-**Hunny7773/Hunny7773** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MSc CA & IT Student | PHP & WordPress Developer | AI/ML Enthusiast
 
-Here are some ideas to get you started:
+I enjoy building **practical web applications and intelligent systems** — currently working with **PHP, WordPress, Python, AI/ML, and Computer Vision**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I Work With
+
+`PHP` `WordPress` `Python` `MySQL` `Git` `HTML` `CSS` `JavaScript`
+`NumPy` `Pandas` `Matplotlib` `Seaborn` `OpenCV` `Machine Learning` `Statistics` `Mathematics`
+
+### 💻 Personal Projects
+
+A few things I've built, explored, and am still working on:
+
+🕶️ **Invisible Cloak** — Computer Vision | ✅ Completed
+🏎️ **LapLegend** — PHP Web Application | ✅ Completed
+🤖 **TRUSTRA** — AI/ML Security Project | 🚧 In Progress
+🔒 **More coming soon...**
+
+### 🎯 Current Focus
+
+Growing stronger in **PHP & WordPress development** while building deeper foundations in **Mathematics, Statistics, Data Analysis, AI/ML, and Computer Vision**.
+
+### ⚡ Build. Learn. Improve.
